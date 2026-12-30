@@ -11,6 +11,7 @@ We build software for film distributors and cinemas. These are the open source P
 | [iopole-api](https://github.com/cnfilms/iopole-api) | Connect to the Iopole e-invoicing platform | [PyPI](https://pypi.org/project/iopole-api/) |
 | [izi18n](https://github.com/cnfilms/izi18n) | Translate Python apps with JSON or PO files | [PyPI](https://pypi.org/project/izi18n/) |
 | [pyfacturx](https://github.com/cnfilms/pyfacturx) | Create Factur-X / ZUGFeRD invoices (PDF/A-3 with embedded XML) | [PyPI](https://pypi.org/project/pyfacturx/) |
+| [rtorrent-exporter](https://github.com/cnfilms/rtorrent-exporter) | Export rTorrent metrics to Prometheus, with optional per-peer metrics | [PyPI](https://pypi.org/project/rtorrent-exporter/) |
 
 Other repositories are mostly forks we maintain for our own needs. Issues and pull requests are welcome.
 
